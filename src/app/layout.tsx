@@ -6,6 +6,9 @@ import Chatbot from '@/components/shared/Chatbot'
 export const metadata: Metadata = {
   title: 'Fixigo Lite — Local Service Booking',
   description: 'Book trusted local professionals — electricians, plumbers, appliance repair & more.',
+  verification: {
+    google: 'cbCKfXyC4WVqpkNMeHx7cCvKM6Pg9qVPQd8Xyt8QOdY',
+  },
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
